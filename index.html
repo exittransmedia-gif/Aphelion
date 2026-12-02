@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Aphelion Brews</title>
+ <meta name="description" content="Aphelion es una barra de bebidas de precisión diseñada para quienes eligen su entorno con intención.">
+
+ <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230F0E0C'/%3E%3Ctext x='50' y='68' font-family='Georgia, serif' font-size='55' font-weight='300' fill='%23D97706' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+ <link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-home">
+
+ <div class="particles" aria-hidden="true">
+  <span class="particle"></span><span class="particle"></span><span class="particle"></span><span class="particle"></span>
+  <span class="particle"></span><span class="particle"></span><span class="particle"></span><span class="particle"></span>
+  <span class="particle"></span><span class="particle"></span><span class="particle"></span><span class="particle"></span>
+  <span class="particle"></span><span class="particle"></span><span class="particle"></span><span class="particle"></span>
+  <span class="particle"></span><span class="particle"></span><span class="particle"></span><span class="particle"></span>
+ </div>
+
+ <nav class="top-nav" aria-label="Navegación principal">
+  <a href="#home" class="nav-brand">Aphelion</a>
+  <ul class="nav-links">
+   <li><a href="#home" class="nav-link nav-link-home is-active" data-section="home">Inicio</a></li>
+   <li><a href="#menu" class="nav-link nav-link-menu" data-section="menu">Menú</a></li>
+   <li><a href="#music" class="nav-link nav-link-music" data-section="music">Música</a></li>
+   <li><a href="#jobs" class="nav-link nav-link-jobs" data-section="jobs">Empleos</a></li>
+  </ul>
+ </nav>
+
+ <main class="stage">
+
+  <!-- Sección Hero -->
+  <section class="scene scene-home" id="home" aria-label="Inicio">
+   <div class="scene-media">
+    <video class="scene-video" autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=1920&q=80">
+     <source src="https://videos.pexels.com/video-files/857251/857251-hd_1920_1080_25fps.mp4" type="video/mp4">
+    </video>
+    <div class="scene-overlay"></div>
+   </div>
+
+   <div class="scene-content">
+    <div class="home-eyebrow">Una barra de bebidas de precisión</div>
+    <h1 class="home-title"><span class="title-glow">Aphelion</span></h1>
+    <div class="home-divider"></div>
+    <p class="home-tagline">Calidez, medida.</p>
+    <p class="home-desc">Cada ingrediente trazable. Cada taza deliberada. La atmósfera cumple exactamente lo que promete.</p>
+    <a href="#menu" class="home-cta">
+     <span>Entrar a la experiencia</span>
+     <svg class="cta-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+     </svg>
+    </a>
+    <p class="home-address">47 Orbit Lane, Quezon City &middot; Abierto todos los días, de 7:00 a 23:00</p>
+   </div>
+
+   <a href="#menu" class="scroll-cue" aria-label="Ir al Menú">
+    <span class="scroll-cue-label">Explorar</span>
+    <span class="scroll-cue-line" aria-hidden="true"></span>
+   </a>
+  </section>
+
+  <!-- Sección Menú -->
+  <section class="scene scene-menu" id="menu" aria-label="Menú">
+   <div class="scene-media">
+    <div class="scene-overlay scene-overlay-menu"></div>
+   </div>
+
+   <div class="scene-content scene-content-section">
+    <header class="menu-header reveal">
+     <span class="section-eyebrow">01 &middot; Menú</span>
+     <h2 class="menu-title">El Vertido</h2>
+     <p class="menu-subtitle">Cada ingrediente tiene un origen.</p>
+    </header>
+
+    <div class="menu-body">
+     <div class="menu-category reveal">
+      <h3 class="menu-cat-label">Bebidas de Autor</h3>
+      <div class="menu-items">
+       <article class="menu-glasscard">
+        <div class="glasscard-image-wrap">
+          <img class="glasscard-image" src="https://files.catbox.moe/7hbsai.png" alt="Latte de Avena Perihelion">
+        </div>
+        <div class="glasscard-header"><h4>Latte de Avena Perihelion</h4><span class="glasscard-price">&#8369;185</span></div>
+        <p class="glasscard-tags">Vegano &middot; Sin lácteos</p>
+        <p class="glasscard-desc">Doble extracción de granos de origen único de Benguet, leche de avena y espuma fría de canela.</p>
+       </article>
+
+       <article class="menu-glasscard">
+        <div class="glasscard-image-wrap">
+          <img class="glasscard-image" src="https://files.catbox.moe/hu3coh.png" alt="Cold Brew Cassini">
+        </div>
+        <div class="glasscard-header"><h4>Cold Brew Cassini</h4><span class="glasscard-price">&#8369;175</span></div>
+        <p class="glasscard-tags">Vegano &middot; ~50 kcal</p>
+        <p class="glasscard-desc">Extracción en frío de Sagada durante 20 horas rebajada con agua de coco.</p>
+       </article>
+
+       <article class="menu-glasscard">
+        <div class="glasscard-image-wrap">
+          <img class="glasscard-image" src="https://files.catbox.moe/u3fk9r.png" alt="Matcha Solstice">
+        </div>
+        <div class="glasscard-header"><h4>Matcha Solstice</h4><span class="glasscard-price">&#8369;195</span></div>
+        <p class="glasscard-tags">Vegano &middot; Sin gluten &middot; ~90 kcal</p>
+        <p class="glasscard-desc">Matcha ceremonial de Uji batido hasta lograr espuma de jade, leche de avena y vainilla prensada en frío.</p>
+       </article>
+
+       <article class="menu-glasscard">
+        <div class="glasscard-image-wrap">
+          <img class="glasscard-image" src="https://files.catbox.moe/rpiw2v.png" alt="Proteína Apogee">
+        </div>
+        <div class="glasscard-header"><h4>Proteína Apogee</h4><span class="glasscard-price">&#8369;220</span></div>
+        <p class="glasscard-tags">Alto en proteínas &middot; Sin gluten &middot; 28g</p>
+        <p class="glasscard-desc">Aislado de suero de vainilla, banana saba, leche de cajú y nibs de cacao de Davao.</p>
+       </article>
+
+       <article class="menu-glasscard">
+        <div class="glasscard-image-wrap">
+          <img class="glasscard-image" src="https://files.catbox.moe/5ahuij.png" alt="Hojicha Zenith">
+        </div>
+        <div class="glasscard-header"><h4>Hojicha Zenith</h4><span class="glasscard-price">&#8369;170</span></div>
+        <p class="glasscard-tags">Vegano &middot; Sin lácteos &middot; ~45 kcal</p>
+        <p class="glasscard-desc">Hojicha de Uji tostado a fuego lento, infusionado largamente y servido sobre hielo con un hilo de leche de avena y una sola gota de sirope de arroz integral. Ahumado, suave, casi ingrávido.</p>
+       </article>
+
+       <article class="menu-glasscard">
+        <div class="glasscard-image-wrap">
+          <img class="glasscard-image" src="https://files.catbox.moe/756f7r.png" alt="Tónica Equinox">
+        </div>
+        <div class="glasscard-header"><h4>Tónica Equinox</h4><span class="glasscard-price">&#8369;180</span></div>
+        <p class="glasscard-tags">Vegano &middot; Sin lácteos &middot; ~35 kcal</p>
+        <p class="glasscard-desc">Ristretto doble sobre agua tónica bien fría y una rodaja de calamansi deshidratado. La carbonatación realza el brillo del café sin dulzor; el final es seco y eléctrico.</p>
+       </article>
+      </div>
+     </div>
+
+     <div class="menu-category reveal">
+      <h3 class="menu-cat-label">Platos de Tierra</h3>
+      <div class="menu-items">
+       <article class="menu-glasscard">
+        <div class="glasscard-image-wrap">
+          <img class="glasscard-image" src="https://files.catbox.moe/2ju3xk.png" alt="Bowl de Granos de Cosecha">
+        </div>
+        <div class="glasscard-header"><h4>Bowl de Granos de Cosecha</h4><span class="glasscard-price">&#8369;280</span></div>
+        <p class="glasscard-desc">Farro tibio, tomates reliquia asados, broccolini a la brasa y garbanzos con za'atar.</p>
+       </article>
+
+       <article class="menu-glasscard">
+        <div class="glasscard-image-wrap">
+          <img class="glasscard-image" src="https://files.catbox.moe/v9fnkx.png" alt="Soba de Atún Sellado">
+        </div>
+        <div class="glasscard-header"><h4>Soba de Atún Sellado</h4><span class="glasscard-price">&#8369;320</span></div>
+        <p class="glasscard-desc">Fideos soba fríos de trigo sarraceno en dashi de yuzu con atún aleta amarilla sellado con sésamo.</p>
+       </article>
+      </div>
+     </div>
+
+     <div class="menu-category reveal">
+      <h3 class="menu-cat-label">Órbita Suave</h3>
+      <div class="menu-items">
+       <article class="menu-glasscard">
+        <div class="glasscard-image-wrap">
+          <img class="glasscard-image" src="https://files.catbox.moe/rjq2x7.png" alt="Tarta Proteica de Chocolate Amargo">
+        </div>
+        <div class="glasscard-header"><h4>Tarta Proteica de Chocolate Amargo</h4><span class="glasscard-price">&#8369;165</span></div>
+        <p class="glasscard-desc">Ganache de chocolate amargo de Davao al 72% sobre base de almendras.</p>
+       </article>
+
+       <article class="menu-glasscard">
+        <div class="glasscard-image-wrap">
+          <img class="glasscard-image" src="https://files.catbox.moe/iv9aj1.png" alt="Canelé de Earl Grey">
+        </div>
+        <div class="glasscard-header"><h4>Canelé de Earl Grey</h4><span class="glasscard-price">&#8369;135</span></div>
+        <p class="glasscard-desc">Canelé de Burdeos horneado en moldes de cobre curados con cera de abejas, infusionado con bergamota Earl Grey.</p>
+       </article>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <!-- Sección Música -->
+  <section class="scene scene-music" id="music" aria-label="Música y ambiente">
+   <div class="scene-media">
+    <div class="scene-overlay scene-overlay-music"></div>
+   </div>
+
+   <div class="scene-content scene-content-section">
+    <div class="music-layout reveal">
+     <div class="music-left">
+      <span class="section-eyebrow">02 &middot; Atmósfera</span>
+      <h2 class="music-title">La Frecuencia</h2>
+      <p class="music-desc">Las luces permanecen al 70% de su intensidad. Cálidas, direccionales, nunca cenitales. La acústica fue calibrada para conversar, no para actuar.</p>
+
+      <!-- Reproductor -->
+      <div class="player-glass" id="musicPlayer">
+       <div class="player-art">
+        <img src="https://images.genius.com/4e86485248f25fb652fd7a7a09fcf230.1000x1000x1.png" alt="Portada del álbum" id="playerArt">
+       </div>
+       <div class="player-info">
+        <p class="player-track" id="playerTrack">marjorie</p>
+        <p class="player-artist" id="playerArtist">Taylor Swift</p>
+        <div class="player-progress"><div class="player-progress-bar" id="playerProgress"></div></div>
+        <div class="player-controls">
+         <button class="player-btn" id="playerPrev" aria-label="Pista anterior">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M19 20L9 12l10-8v16zM5 19h2V5H5v14z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+         </button>
+         <button class="player-btn player-btn-play" id="playerPlay" aria-label="Reproducir o pausar">
+          <svg viewBox="0 0 24 24" fill="none" id="playIcon"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          <svg viewBox="0 0 24 24" fill="none" id="pauseIcon" style="display:none"><path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z" fill="currentColor"/></svg>
+         </button>
+         <button class="player-btn" id="playerNext" aria-label="Siguiente pista">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M5 4l10 8-10 8V4zm9 0h2v16h-2V4z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+         </button>
+        </div>
+       </div>
+      </div>
+
+      <div class="ritual-glass">
+       <p class="ritual-title">Hora de Última Luz</p>
+       <p class="ritual-when">Todos los viernes a las 18:00</p>
+       <p class="ritual-desc">La lista de reproducción baja el ritmo a piezas instrumentales. La puerta de entrada queda abierta. Sin agenda. Solo la decisión de quedarse.</p>
+      </div>
+     </div>
+
+     <div class="music-right">
+      <div class="playlist-glass">
+       <h3 class="playlist-label">Sonando ahora</h3>
+       <ol class="playlist">
+        <li data-image="https://images.genius.com/4e86485248f25fb652fd7a7a09fcf230.1000x1000x1.png" data-track="marjorie" data-artist="Taylor Swift"><span class="pl-num">01</span><span class="pl-artist">Taylor Swift</span><span class="pl-song">marjorie</span></li>
+        <li data-image="https://images.genius.com/7d0d55bc0879faa98cdadbef8a19d211.1000x1000x1.png" data-track="Moon Song" data-artist="Phoebe Bridgers"><span class="pl-num">02</span><span class="pl-artist">Phoebe Bridgers</span><span class="pl-song">Moon Song</span></li>
+        <li data-image="https://images.genius.com/34b658a49107700fb84befb1078a9fe3.600x597x1.jpg" data-track="Holocene" data-artist="Bon Iver"><span class="pl-num">03</span><span class="pl-artist">Bon Iver</span><span class="pl-song">Holocene</span></li>
+        <li data-image="https://images.genius.com/5229d72f19e9895d28f1c8903144de07.1000x1000x1.png" data-track="First Love / Late Spring" data-artist="Mitski"><span class="pl-num">04</span><span class="pl-artist">Mitski</span><span class="pl-song">First Love / Late Spring</span></li>
+        <li data-image="https://images.genius.com/2dd4ed15fde5c14cc61fbde9ab47e1c7.1000x1000x1.jpg" data-track="Anchor" data-artist="Novo Amor"><span class="pl-num">05</span><span class="pl-artist">Novo Amor</span><span class="pl-song">Anchor</span></li>
+        <li data-image="https://images.genius.com/750737a023d383b93057b73d546bfe4e.1000x1000x1.png" data-track="Ivy" data-artist="Frank Ocean"><span class="pl-num">06</span><span class="pl-artist">Frank Ocean</span><span class="pl-song">Ivy</span></li>
+        <li data-image="https://images.genius.com/a279ae6c9053d32de48df2f959a784ed.637x637x1.png" data-track="Kokomo, IN" data-artist="Japanese Breakfast"><span class="pl-num">07</span><span class="pl-artist">Japanese Breakfast</span><span class="pl-song">Kokomo, IN</span></li>
+        <li data-image="https://images.genius.com/4a82d8ab652cd69ff95b6bcb44264b14.1000x1000x1.png" data-track="Death With Dignity" data-artist="Sufjan Stevens"><span class="pl-num">08</span><span class="pl-artist">Sufjan Stevens</span><span class="pl-song">Death With Dignity</span></li>
+        <li data-image="https://images.genius.com/0f06931d05bd3921e8c98fd2aa087307.1000x1000x1.png" data-track="Venice Bitch" data-artist="Lana Del Rey"><span class="pl-num">09</span><span class="pl-artist">Lana Del Rey</span><span class="pl-song">Venice Bitch</span></li>
+        <li data-image="https://images.genius.com/405bc0102fc8a3fd251e3e40536ed9c4.1000x1000x1.png" data-track="Million Reasons" data-artist="Lady Gaga"><span class="pl-num">10</span><span class="pl-artist">Lady Gaga</span><span class="pl-song">Million Reasons</span></li>
+       </ol>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+
+  <!-- Sección Empleos -->
+  <section class="scene scene-jobs" id="jobs" aria-label="Empleos">
+   <div class="scene-media">
+    <div class="scene-overlay scene-overlay-jobs"></div>
+   </div>
+
+   <div class="scene-content scene-content-section">
+    <div class="jobs-watermark" aria-hidden="true">OFICIO</div>
+
+    <header class="jobs-header reveal">
+     <span class="section-eyebrow">03 &middot; Carreras</span>
+     <h2 class="jobs-title">Ven a Trabajar Aquí</h2>
+     <p class="jobs-subtitle">Somos pocos. Cada persona importa mucho.</p>
+    </header>
+
+    <div class="jobs-culture-glass reveal">
+     <span class="culture-quote-mark" aria-hidden="true">"</span>
+     <p>Trabajar en Aphelion significa que te traten como a alguien con criterio, porque te contratamos asumiendo que lo tienes. No hacemos positividad tóxica, cultura impostada ni diversión obligatoria.</p>
+    </div>
+
+    <div class="jobs-benefits reveal">
+     <div class="benefit-item"><span class="benefit-dot" aria-hidden="true"></span><span class="benefit-text">Remuneración sobre el mercado</span></div>
+     <div class="benefit-item"><span class="benefit-dot" aria-hidden="true"></span><span class="benefit-text">Bebidas y comidas sin cargo</span></div>
+     <div class="benefit-item"><span class="benefit-dot" aria-hidden="true"></span><span class="benefit-text">Turnos flexibles</span></div>
+     <div class="benefit-item"><span class="benefit-dot" aria-hidden="true"></span><span class="benefit-text">Autonomía creativa</span></div>
+    </div>
+
+    <div class="jobs-grid reveal">
+     <article class="job-glasscard job-glasscard-offset">
+      <span class="job-number" aria-hidden="true">01</span>
+      <h3 class="job-glasscard-title">Arquitecto de Bebidas</h3>
+      <p class="job-glasscard-role">Barista / Líder de Barra</p>
+      <p class="job-glasscard-body">Hazte cargo de cada bebida en El Vertido. Mantén la calibración y sostén la consistencia en cada turno. Tienes opiniones firmes sobre los ratios de extracción y casi siempre tienes razón.</p>
+     </article>
+
+     <article class="job-glasscard">
+      <span class="job-number" aria-hidden="true">02</span>
+      <h3 class="job-glasscard-title">Anfitrión de Sala</h3>
+      <p class="job-glasscard-role">Atención en Salón</p>
+      <p class="job-glasscard-body">Gestiona el servicio desde el pedido hasta el cierre. Cuida el salón con la atención justa para que los visitantes se sientan acompañados y la sobriedad necesaria para que no se sientan observados.</p>
+     </article>
+
+     <article class="job-glasscard">
+      <span class="job-number" aria-hidden="true">03</span>
+      <h3 class="job-glasscard-title">Curador de Provisiones</h3>
+      <p class="job-glasscard-role">Abastecimiento e Inventario</p>
+      <p class="job-glasscard-body">Selecciona y administra todos los ingredientes, desde lotes de café hasta agar y cera de abejas. Sostén los estándares de calidad y las relaciones que los hacen posibles.</p>
+     </article>
+
+     <article class="job-glasscard job-glasscard-offset">
+      <span class="job-number" aria-hidden="true">04</span>
+      <h3 class="job-glasscard-title">Corresponsal Visual</h3>
+      <p class="job-glasscard-role">Marca y Contenido</p>
+      <p class="job-glasscard-body">Dirige la presencia visual de Aphelion: fotografía, diseño editorial, textos de temporada y piezas que parecen espontáneas porque pusiste el trabajo antes de que llegara nadie.</p>
+     </article>
+    </div>
+
+    <div class="jobs-apply-glass reveal">
+     <p class="apply-label">Cómo postularse</p>
+     <p class="apply-text">Sin formularios. Sin cartas de presentación. Escríbenos a <a href="mailto:orbit@aphelion.cafe">orbit@aphelion.cafe</a>. Cuéntanos qué pondrías a sonar un martes tranquilo a las 22:00.</p>
+     <a href="mailto:orbit@aphelion.cafe" class="apply-cta">Enviar un correo</a>
+    </div>
+   </div>
+  </section>
+
+ </main>
+
+ <footer class="site-footer">
+  <span>Aphelion</span><span class="footer-dot"></span>
+  <span>47 Orbit Lane, Quezon City</span><span class="footer-dot"></span>
+  <span>Abierto todos los días, de 7:00 a 23:00</span><span class="footer-dot"></span>
+  <span>2026</span><span class="footer-dot"></span>
+  <a href="mailto:orbit@aphelion.cafe">orbit@aphelion.cafe</a>
+ </footer>
+
+ <script src="main.js"></script>
+</body>
+</html>
